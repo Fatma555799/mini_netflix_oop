@@ -1,0 +1,3 @@
+﻿  netflix.cpp
+C:\Users\notha\source\repos\making entertainment\making entertainment\netflix.cpp(210,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  making entertainment.vcxproj -> C:\Users\notha\source\repos\making entertainment\x64\Debug\making entertainment.exe
